@@ -13,15 +13,16 @@
 
 <table>
 <tr>
-<td valign="top"><img src="./surya-ascii.svg" height="470" alt="Surya Hariharan — ASCII portrait" /></td>
-<td valign="top"><img src="./info-card.svg" height="470" alt="Surya Hariharan — experience, stack, highlights" /></td>
+<td valign="top"><img src="./surya-ascii.svg" height="470" alt="Surya HA — ASCII portrait" /></td>
+<td valign="top"><img src="./info-card.svg" height="470" alt="Surya HA — experience, stack, highlights" /></td>
 </tr>
 </table>
 
 <br>
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Surya_Hariharan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/surya-ha-9a0a5a291/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-suryaha.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://suryaha.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Surya_HA-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/surya-ha-9a0a5a291/)
 [![Instagram](https://img.shields.io/badge/Instagram-__surya__ha-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_surya_ha)
 [![Email](https://img.shields.io/badge/Email-suryahariharan2006@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:suryahariharan2006@gmail.com)
 
